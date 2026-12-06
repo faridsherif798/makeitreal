@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MakeItReal - Premium 3D Printed Products. High-quality 3D printed items including controller stands, Nintendo Joy-Con grips, smartphone stands, and keycaps. Fast delivery, competitive prices. Order online or call +20 121 0340369.">
+    <meta name="keywords" content="3D printed products, controller stand, Nintendo Joy-Con grip, smartphone stand, 3D printing, MakeItReal">
+    <meta name="author" content="MakeItReal">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="MakeItReal - Premium 3D Printed Products">
+    <meta property="og:description" content="High-quality 3D printed items with fast delivery. Order online or WhatsApp +20 121 0340369">
+    <meta property="og:type" content="business.business">
+    <title>MakeItReal - Premium 3D Printed Products | Order Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">🎯 MakeItReal</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <section id="search-section" class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    class="search-input" 
+                    placeholder="🔍 Search products (e.g., 'water', 'controller', 'stand')..."
+                    onkeyup="searchProducts()"
+                >
+                <button class="btn btn-primary" onclick="searchProducts()">Search</button>
+                <button class="btn btn-secondary" onclick="clearSearch()">Clear</button>
+            </div>
+            <div class="category-tabs">
+                <button class="category-tab active" onclick="filterByCategory('all', this)">All</button>
+                <button class="category-tab" onclick="filterByCategory('gaming', this)">Gaming</button>
+                <button class="category-tab" onclick="filterByCategory('fidget-toys', this)">Fidget Toys</button>
+                <button class="category-tab" onclick="filterByCategory('home-car', this)">Home & Car</button>
+                <button class="category-tab" onclick="filterByCategory('decor', this)">Decor</button>
+                <button class="category-tab" onclick="filterByCategory('accessories', this)">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Product 2: Organic Controller Support -->
+                <div class="product-card" data-product="controller stand organic design" data-category="gaming" onclick="goToProduct('product-controller-stand.html')">
+                    <div class="product-image">
+                        <img id="main-image" src="images/controller-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EController%3C/text%3E%3C/svg%3E&quot;" alt="Controller Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="current-image">1</span> / 5</span>
+                        <button class="gallery-btn next-btn" onclick="nextImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Controller Stand - Organic Design</h3>
+                    <p class="product-price">$12.99</p>
+                    <ul class="product-features">
+                        <li>✓ Modern Design</li>
+                        <li>✓ Stable Base</li>
+                        <li>✓ Universal Fit</li>
+                        <li>✓ Lightweight</li>
+                    </ul>
+                    <p class="product-desc">Beautiful stand with organic lattice design. Supports any controller type!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Controller Stand', 12.99)">Order Now</button>
+                </div>
+
+                <!-- Product 3: Nintendo Joy-Con Grip -->
+                <div class="product-card" data-product="nintendo switch joy-con grip" data-category="gaming" onclick="goToProduct('product-nintendo-joycon.html')">
+                    <div class="product-image">
+                        <img id="nintendo-main-image" src="images/nintendo-joycon-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3ENintendo Joy-Con%3C/text%3E%3C/svg%3E&quot;" alt="Nintendo Joy-Con Grip">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevNintendoImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="nintendo-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextNintendoImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Nintendo Switch Joy-Con Grip</h3>
+                    <p class="product-price">$9.99</p>
+                    <ul class="product-features">
+                        <li>✓ Perfect Fit</li>
+                        <li>✓ Comfortable Grip</li>
+                        <li>✓ Durable PLA</li>
+                        <li>✓ Easy Installation</li>
+                    </ul>
+                    <p class="product-desc">Enhanced grip for Nintendo Switch Joy-Con controllers. Play longer, grip better!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Nintendo Joy-Con Grip', 9.99)">Order Now</button>
+                </div>
+
+                <!-- Product 4: Smartphone Stand -->
+                <div class="product-card" data-product="smartphone stand print in place" data-category="accessories" onclick="goToProduct('product-smartphone-stand.html')">
+                    <div class="product-image">
+                        <img id="phone-main-image" src="images/smartphone-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3ESmartphone Stand%3C/text%3E%3C/svg%3E&quot;" alt="Smartphone Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevPhoneImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="phone-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextPhoneImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Smartphone Stand - Print In Place</h3>
+                    <p class="product-price">$7.99</p>
+                    <ul class="product-features">
+                        <li>✓ Compact Design</li>
+                        <li>✓ Print In Place</li>
+                        <li>✓ Keychain Ready</li>
+                        <li>✓ Universal Fit</li>
+                    </ul>
+                    <p class="product-desc">Portable smartphone stand. Perfect for desk, travel, or keychain!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Smartphone Stand', 7.99)">Order Now</button>
+                </div>
+
+                <!-- Product 5: Joystick Keycap -->
+                <div class="product-card" data-product="joystick keycap arrow keyboard" data-category="gaming" onclick="goToProduct('product-joystick-keycap.html')">
+                    <div class="product-image">
+                        <img id="joystick-main-image" src="images/joystick-keycap-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EJoystick Keycap%3C/text%3E%3C/svg%3E&quot;" alt="Joystick Keycap">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevJoystickImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="joystick-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextJoystickImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Joystick Keycap - Arrow Design</h3>
+                    <p class="product-price">$6.99</p>
+                    <ul class="product-features">
+                        <li>✓ Unique Arrow Design</li>
+                        <li>✓ Keyboard Compatible</li>
+                        <li>✓ Vibrant Colors</li>
+                        <li>✓ Easy Swap</li>
+                    </ul>
+                    <p class="product-desc">Stylish joystick keycap for mechanical keyboards. Express yourself!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Joystick Keycap', 6.99)">Order Now</button>
+                </div>
+
+                <!-- Product 6: Gear Shift Fidget Toy XXL -->
+                <div class="product-card" data-product="gear shift fidget toy xxl print in place" data-category="fidget-toys" onclick="goToProduct('product-gear-shift-fidget-toy.html')">
+                    <div class="product-image">
+                        <img id="gear-main-image" src="images/gear-shift-fidget-toy-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EGear Shift Fidget Toy%3C/text%3E%3C/svg%3E&quot;" alt="Gear Shift Fidget Toy XXL">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevGearImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="gear-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextGearImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Gear Shift Fidget Toy XXL - Print In Place</h3>
+                    <p class="product-price">$8.99</p>
+                    <ul class="product-features">
+                        <li>✓ Print In Place</li>
+                        <li>✓ Interlocking Gear Mechanism</li>
+                        <li>✓ XXL Size</li>
+                        <li>✓ Satisfying Tactile Spin</li>
+                    </ul>
+                    <p class="product-desc">Extra-large gear shift fidget toy, printed as one interlocking piece with no assembly needed. Satisfying spin action for stress relief and desk fun!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Gear Shift Fidget Toy XXL', 8.99)">Order Now</button>
+                </div>
+
+                <!-- Product 7: Decorative F1 Logo -->
+                <div class="product-card" data-product="decorative f1 logo formula 1" data-category="decor" onclick="goToProduct('product-f1-logo.html')">
+                    <div class="product-image">
+                        <img id="f1-logo-main-image" src="images/f1-logo-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EF1 Logo%3C/text%3E%3C/svg%3E&quot;" alt="Decorative F1 Logo">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevF1LogoImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="f1-logo-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextF1LogoImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Decorative F1 Logo - Formula 1</h3>
+                    <p class="product-price">$6.99</p>
+                    <ul class="product-features">
+                        <li>✓ Formula 1 Fan Art</li>
+                        <li>✓ Detailed Logo Design</li>
+                        <li>✓ Wall or Shelf Display</li>
+                        <li>✓ Lightweight</li>
+                    </ul>
+                    <p class="product-desc">Decorative Formula 1 logo, perfect for fans to display on a wall, shelf, or desk. A sharp, detailed piece to show off your love for racing!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Decorative F1 Logo', 6.99)">Order Now</button>
+                </div>
+
+                <!-- Product 8: Cup Holder Trashcan -->
+                <div class="product-card" data-product="cup holder trashcan" data-category="home-car" onclick="goToProduct('product-cup-holder-trashcan.html')">
+                    <div class="product-image">
+                        <img id="cup-holder-main-image" src="images/cup-holder-trashcan-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3ECup Holder Trashcan%3C/text%3E%3C/svg%3E&quot;" alt="Cup Holder Trashcan">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevCupHolderImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="cup-holder-current-image">1</span> / 2</span>
+                        <button class="gallery-btn next-btn" onclick="nextCupHolderImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Cup Holder Trashcan</h3>
+                    <p class="product-price">$7.99</p>
+                    <ul class="product-features">
+                        <li>✓ Fits Standard Cup Holders</li>
+                        <li>✓ Compact Trash Bin</li>
+                        <li>✓ Car & Desk Friendly</li>
+                        <li>✓ Easy to Empty</li>
+                    </ul>
+                    <p class="product-desc">Mini trash can that fits snugly into your car's cup holder or a desk cup holder, keeping small trash contained and easy to empty on the go!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Cup Holder Trashcan', 7.99)">Order Now</button>
+                </div>
+
+                <!-- Product 9: Ultimate 360 Gyro Fidget Toy -->
+                <div class="product-card" data-product="ultimate 360 gyro fidget toy print in place" data-category="fidget-toys" onclick="goToProduct('product-gyro-fidget-toy.html')">
+                    <div class="product-image">
+                        <img id="gyro-main-image" src="images/gyro-fidget-toy-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EGyro Fidget Toy%3C/text%3E%3C/svg%3E&quot;" alt="Ultimate 360 Gyro Fidget Toy">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevGyroImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="gyro-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextGyroImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Ultimate 360° Gyro Fidget Toy - Print In Place</h3>
+                    <p class="product-price">$8.99</p>
+                    <ul class="product-features">
+                        <li>✓ Print In Place</li>
+                        <li>✓ 360° Spinning Gyro</li>
+                        <li>✓ Smooth Rotation</li>
+                        <li>✓ Satisfying Fidget Toy</li>
+                    </ul>
+                    <p class="product-desc">Ultimate 360° gyro fidget toy, printed as one moving piece with no assembly needed. Spins smoothly in every direction for satisfying, endless fidgeting!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Ultimate 360° Gyro Fidget Toy', 8.99)">Order Now</button>
+                </div>
+
+                <!-- Product 10: SpinDot Void Fidget Toy -->
+                <div class="product-card" data-product="spindot void fidget optical illusion" data-category="fidget-toys" onclick="goToProduct('product-spindot-void.html')">
+                    <div class="product-image">
+                        <img id="spindot-main-image" src="images/spindot-void-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3ESpinDot Void%3C/text%3E%3C/svg%3E&quot;" alt="SpinDot Void Fidget Toy">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevSpindotImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="spindot-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextSpindotImage(event)">Next ❯</button>
+                    </div>
+                    <h3>SpinDot Void - Optical Illusion Fidget Toy</h3>
+                    <p class="product-price">$6.99</p>
+                    <ul class="product-features">
+                        <li>✓ Print In Place</li>
+                        <li>✓ Mesmerizing Optical Illusion</li>
+                        <li>✓ Smooth Spin</li>
+                        <li>✓ Fun Desk Toy</li>
+                    </ul>
+                    <p class="product-desc">Spinning fidget toy that creates a mesmerizing "void" optical illusion as it spins. Printed in place with no assembly needed - endlessly fun to watch and fidget with!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('SpinDot Void Fidget Toy', 6.99)">Order Now</button>
+                </div>
+
+                <!-- Product 11: Modern Apple Watch Charging Stand -->
+                <div class="product-card" data-product="modern apple watch charging stand" data-category="accessories" onclick="goToProduct('product-apple-watch-stand.html')">
+                    <div class="product-image">
+                        <img id="watch-stand-main-image" src="images/apple-watch-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EWatch Charging Stand%3C/text%3E%3C/svg%3E&quot;" alt="Modern Apple Watch Charging Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevWatchStandImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="watch-stand-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextWatchStandImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Modern Apple Watch Charging Stand</h3>
+                    <p class="product-price">$9.99</p>
+                    <ul class="product-features">
+                        <li>✓ Sleek Modern Design</li>
+                        <li>✓ Fits Apple Watch Charger</li>
+                        <li>✓ Built-In Cable Management</li>
+                        <li>✓ Stable Base</li>
+                    </ul>
+                    <p class="product-desc">Modern charging stand designed to hold your Apple Watch charger upright, keeping your nightstand or desk tidy while your watch charges in style.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Modern Apple Watch Charging Stand', 9.99)">Order Now</button>
+                </div>
+
+                <!-- Product 12: Minimalist Phone Stand -->
+                <div class="product-card" data-product="minimalist phone stand" data-category="accessories" onclick="goToProduct('product-minimalist-phone-stand.html')">
+                    <div class="product-image">
+                        <img id="minimal-stand-main-image" src="images/minimalist-phone-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EMinimalist Phone Stand%3C/text%3E%3C/svg%3E&quot;" alt="Minimalist Phone Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevMinimalStandImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="minimal-stand-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextMinimalStandImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Minimalist Phone Stand</h3>
+                    <p class="product-price">$7.99</p>
+                    <ul class="product-features">
+                        <li>✓ Minimalist Design</li>
+                        <li>✓ Sleek & Compact</li>
+                        <li>✓ Universal Fit</li>
+                        <li>✓ Stable Base</li>
+                    </ul>
+                    <p class="product-desc">Clean, minimalist phone stand with sleek lines that fits right into any modern desk setup. Simple, sturdy, and ready to use straight off the print bed.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Minimalist Phone Stand', 7.99)">Order Now</button>
+                </div>
+
+                <!-- Product 13: Stitch Phone Holder -->
+                <div class="product-card" data-product="stitch phone holder" data-category="accessories" onclick="goToProduct('product-stitch-phone-holder.html')">
+                    <div class="product-image">
+                        <img id="stitch-holder-main-image" src="images/stitch-phone-holder-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EStitch Phone Holder%3C/text%3E%3C/svg%3E&quot;" alt="Stitch Phone Holder">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevStitchHolderImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="stitch-holder-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextStitchHolderImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Stitch Phone Holder</h3>
+                    <p class="product-price">$8.99</p>
+                    <ul class="product-features">
+                        <li>✓ Cute Stitch Design</li>
+                        <li>✓ Fun Character Holder</li>
+                        <li>✓ Sturdy Base</li>
+                        <li>✓ Universal Fit</li>
+                    </ul>
+                    <p class="product-desc">Adorable Stitch-themed phone holder, perfect for fans who want a fun character piece on their desk while keeping their phone propped up and visible.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Stitch Phone Holder', 8.99)">Order Now</button>
+                </div>
+
+                <!-- Product 14: Modern Phone Stand -->
+                <div class="product-card" data-product="modern phone stand" data-category="accessories" onclick="goToProduct('product-phone-stand-no-ams.html')">
+                    <div class="product-image">
+                        <img id="no-ams-stand-main-image" src="images/modern-phone-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EPhone Stand%3C/text%3E%3C/svg%3E&quot;" alt="Modern Phone Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevNoAmsStandImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="no-ams-stand-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextNoAmsStandImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Modern Phone Stand</h3>
+                    <p class="product-price">$6.99</p>
+                    <ul class="product-features">
+                        <li>✓ Single-Color Print</li>
+                        <li>✓ No AMS/Multi-Material Needed</li>
+                        <li>✓ Simple & Sturdy</li>
+                        <li>✓ Quick Turnaround</li>
+                    </ul>
+                    <p class="product-desc">Simple, single-filament phone stand - no multi-color printer needed to make it. Sturdy, no-fuss design that gets your phone propped up in seconds.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Modern Phone Stand', 6.99)">Order Now</button>
+                </div>
+
+                <!-- Product 15: Stylish Phone Stand -->
+                <div class="product-card" data-product="stylish phone stand aesthetic wiggle" data-category="accessories" onclick="goToProduct('product-stylish-phone-stand.html')">
+                    <div class="product-image">
+                        <img id="stylish-stand-main-image" src="images/stylish-phone-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EStylish Phone Stand%3C/text%3E%3C/svg%3E&quot;" alt="Stylish Phone Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevStylishStandImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="stylish-stand-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextStylishStandImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Stylish Phone Stand</h3>
+                    <p class="product-price">$7.99</p>
+                    <ul class="product-features">
+                        <li>✓ Aesthetic Wiggle Design</li>
+                        <li>✓ Eye-Catching Look</li>
+                        <li>✓ Stable Base</li>
+                        <li>✓ Universal Fit</li>
+                    </ul>
+                    <p class="product-desc">Stylish phone stand with a fun, wavy "wiggle" silhouette that adds a touch of aesthetic flair to your desk while holding your phone securely.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Stylish Phone Stand', 7.99)">Order Now</button>
+                </div>
+
+                <!-- Product 16: Card Sized Fidget -->
+                <div class="product-card" data-product="card sized fidget 4 in 1" data-category="fidget-toys" onclick="goToProduct('product-card-sized-fidget.html')">
+                    <div class="product-image">
+                        <img id="card-fidget-main-image" src="images/card-sized-fidget-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3ECard Sized Fidget%3C/text%3E%3C/svg%3E&quot;" alt="Card Sized Fidget">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevCardFidgetImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="card-fidget-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextCardFidgetImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Card Sized Fidget</h3>
+                    <p class="product-price">$8.99</p>
+                    <ul class="product-features">
+                        <li>✓ 4-in-1 Fidget Functions</li>
+                        <li>✓ Card-Sized & Portable</li>
+                        <li>✓ Print In Place</li>
+                        <li>✓ Fits In Your Wallet</li>
+                    </ul>
+                    <p class="product-desc">Ultimate 4-in-1 fidget toy packed into a slim, card-sized shape that slips right into your wallet or pocket. Printed as one piece - no assembly needed!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Card Sized Fidget', 8.99)">Order Now</button>
+                </div>
+
+                <!-- Product 17: Gamepad and Headset Stand -->
+                <div class="product-card" data-product="gamepad and headset stand" data-category="gaming" onclick="goToProduct('product-gamepad-headset-stand.html')">
+                    <div class="product-image">
+                        <img id="gamepad-stand-main-image" src="images/gamepad-headset-stand-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EGamepad %26 Headset Stand%3C/text%3E%3C/svg%3E&quot;" alt="Gamepad and Headset Stand">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevGamepadStandImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="gamepad-stand-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextGamepadStandImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Gamepad and Headset Stand</h3>
+                    <p class="product-price">$12.99</p>
+                    <ul class="product-features">
+                        <li>✓ Dual Gamepad & Headset Holder</li>
+                        <li>✓ Sturdy Base</li>
+                        <li>✓ Space-Saving Design</li>
+                        <li>✓ Universal Fit</li>
+                    </ul>
+                    <p class="product-desc">2-in-1 stand that holds both your gamepad/controller and headset at once, keeping your desk organized and your gear ready to grab.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Gamepad and Headset Stand', 12.99)">Order Now</button>
+                </div>
+
+                <!-- Product 18: Fortnite Peely Sprite -->
+                <div class="product-card" data-product="fortnite peely sprite" data-category="decor" onclick="goToProduct('product-fortnite-peely.html')">
+                    <div class="product-image">
+                        <img id="peely-main-image" src="images/fortnite-peely-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EFortnite Peely%3C/text%3E%3C/svg%3E&quot;" alt="Fortnite Peely Sprite">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevPeelyImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="peely-current-image">1</span> / 3</span>
+                        <button class="gallery-btn next-btn" onclick="nextPeelyImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Fortnite Peely Sprite</h3>
+                    <p class="product-price">$6.99</p>
+                    <ul class="product-features">
+                        <li>✓ Fortnite Fan Art</li>
+                        <li>✓ Detailed Sprite Design</li>
+                        <li>✓ Wall or Shelf Display</li>
+                        <li>✓ Lightweight</li>
+                    </ul>
+                    <p class="product-desc">Decorative Fortnite Peely sprite, perfect for fans to display on a wall, shelf, or desk. A fun, detailed piece to show off your love for the game!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Fortnite Peely Sprite', 6.99)">Order Now</button>
+                </div>
+
+                <!-- Product 19: Fortnite V-Bucks -->
+                <div class="product-card" data-product="fortnite v-bucks" data-category="decor" onclick="goToProduct('product-fortnite-vbucks.html')">
+                    <div class="product-image">
+                        <img id="vbucks-main-image" src="images/fortnite-vbucks-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EFortnite V-Bucks%3C/text%3E%3C/svg%3E&quot;" alt="Fortnite V-Bucks">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevVbucksImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="vbucks-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextVbucksImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Fortnite V-Bucks</h3>
+                    <p class="product-price">$6.99</p>
+                    <ul class="product-features">
+                        <li>✓ Fortnite Fan Art</li>
+                        <li>✓ V-Bucks Coin Design</li>
+                        <li>✓ Wall or Shelf Display</li>
+                        <li>✓ Lightweight</li>
+                    </ul>
+                    <p class="product-desc">Decorative Fortnite V-Bucks coin, perfect for fans to display on a shelf, desk, or gaming setup. A fun collectible piece for any Fortnite fan!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Fortnite V-Bucks', 6.99)">Order Now</button>
+                </div>
+
+                <!-- Product 20: Switch 2 Joy-Con Mouse Adapter -->
+                <div class="product-card" data-product="switch 2 joycon mouse adapter ergonomic" data-category="gaming" onclick="goToProduct('product-joycon-mouse-adapter.html')">
+                    <div class="product-image">
+                        <img id="mouse-adapter-main-image" src="images/joycon-mouse-adapter-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EJoy-Con Mouse Adapter%3C/text%3E%3C/svg%3E&quot;" alt="Switch 2 Joy-Con Mouse Adapter">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevMouseAdapterImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="mouse-adapter-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextMouseAdapterImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Switch 2 Joy-Con Mouse Adapter - Ergonomic Design</h3>
+                    <p class="product-price">$9.99</p>
+                    <ul class="product-features">
+                        <li>✓ Ergonomic Mouse Grip</li>
+                        <li>✓ Fits Switch 2 Joy-Con</li>
+                        <li>✓ Comfortable Hold</li>
+                        <li>✓ Precise Control</li>
+                    </ul>
+                    <p class="product-desc">Ergonomic adapter that turns your Switch 2 Joy-Con into a comfortable mouse-style grip, giving you precise control and less hand strain during mouse-mode gameplay.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Switch 2 Joy-Con Mouse Adapter', 9.99)">Order Now</button>
+                </div>
+
+                <!-- Product 21: Easy Cable Winder -->
+                <div class="product-card" data-product="easy cable winder" data-category="accessories" onclick="goToProduct('product-cable-winder.html')">
+                    <div class="product-image">
+                        <img id="cable-winder-main-image" src="images/cable-winder-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EEasy Cable Winder%3C/text%3E%3C/svg%3E&quot;" alt="Easy Cable Winder">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevCableWinderImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="cable-winder-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextCableWinderImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Easy Cable Winder</h3>
+                    <p class="product-price">$4.99</p>
+                    <ul class="product-features">
+                        <li>✓ Easy Cable Wrap</li>
+                        <li>✓ Compact & Portable</li>
+                        <li>✓ Keeps Cables Tangle-Free</li>
+                        <li>✓ Fits Most Cable Types</li>
+                    </ul>
+                    <p class="product-desc">Simple cable winder that keeps your charging cables neatly wrapped and tangle-free at home, in your bag, or on your desk.</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Easy Cable Winder', 4.99)">Order Now</button>
+                </div>
+
+                <!-- Product 22: Toothpaste Squeezer 2.0 -->
+                <div class="product-card" data-product="toothpaste squeezer 2.0" data-category="accessories" onclick="goToProduct('product-toothpaste-squeezer.html')">
+                    <div class="product-image">
+                        <img id="toothpaste-main-image" src="images/toothpaste-squeezer-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Crect fill='%23f9fafb' width='200' height='200'/%3E%3Ctext x='50%' y='50%' font-size='18' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EToothpaste Squeezer%3C/text%3E%3C/svg%3E&quot;" alt="Toothpaste Squeezer 2.0">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevToothpasteImage(event)">❮ Previous</button>
+                        <span class="image-counter"><span id="toothpaste-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextToothpasteImage(event)">Next ❯</button>
+                    </div>
+                    <h3>Toothpaste Squeezer 2.0</h3>
+                    <p class="product-price">$4.99</p>
+                    <ul class="product-features">
+                        <li>✓ Print In Place</li>
+                        <li>✓ Easy Squeeze Mechanism</li>
+                        <li>✓ No More Wasted Toothpaste</li>
+                        <li>✓ Fits Standard Tubes</li>
+                    </ul>
+                    <p class="product-desc">Print-in-place toothpaste squeezer that helps you get every last bit out of the tube. A simple bathroom upgrade that pays for itself!</p>
+                    <button class="btn btn-primary" onclick="event.stopPropagation(); addToCart('Toothpaste Squeezer 2.0', 4.99)">Order Now</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Order Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>🛒 Place Your Order</h2>
+            <p class="section-subtitle">Choose your preferred contact method or fill the form below</p>
+            
+            <div class="contact-methods">
+                <div class="method-card">
+                    <h3>📱 WhatsApp</h3>
+                    <p>Get instant response on WhatsApp</p>
+                    <a href="https://wa.me/201210340369?text=Hi%20I%20want%20to%20order%20from%20MakeItReal" target="_blank" class="btn btn-primary">💬 Message on WhatsApp</a>
+                    <p class="note">📞 +20 121 0340369</p>
+                </div>
+                <div class="method-card">
+                    <h3>📞 Call/SMS</h3>
+                    <p>Speak with us directly</p>
+                    <a href="tel:+201210340369" class="btn btn-primary">📞 +20 121 0340369</a>
+                    <p class="note">Available 24/7</p>
+                </div>
+                <div class="method-card">
+                    <h3>📧 Order Form</h3>
+                    <p>Fill the form and we'll contact you</p>
+                    <form class="contact-form" action="https://formspree.io/f/mvkokopv" method="POST" onsubmit="handleOrderForm(event)">
+                        <input type="text" name="name" placeholder="Your Full Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <input type="tel" name="phone" placeholder="Your Phone/WhatsApp" required>
+                        <div id="order-items">
+                            <div class="order-item">
+                                <select name="product_1" class="order-product" required onchange="updateOrderSummary()">
+                                    <option value="">-- Select Product --</option>
+                                </select>
+                                <input type="number" name="quantity_1" class="order-quantity" placeholder="Qty" value="1" min="1" required onchange="updateOrderSummary()">
+                            </div>
+                        </div>
+                        <button type="button" class="btn btn-secondary add-product-btn" onclick="addProductRow()">+ Add Another Product</button>
+                        <input type="hidden" name="order_summary" id="order-summary" value="">
+                        <textarea name="message" placeholder="Special requests or color preferences..." rows="3"></textarea>
+                        <button type="submit" class="btn btn-primary">Send Order</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div id="order-message" class="order-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MakeItReal. Premium 3D Printed Products. All rights reserved.</p>
+            <p>Made with ❤️ for quality craftsmanship</p>
+            <div class="social-links">
+                <a href="#">WhatsApp</a>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

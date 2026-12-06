@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cup Holder Trashcan - Premium 3D Printed Product | MakeItReal">
+    <title>Cup Holder Trashcan | MakeItReal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">🎯 MakeItReal</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="index.html#contact">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <a href="index.html#products" class="back-link">← Back to Products</a>
+
+            <div class="detail-content">
+                <!-- Left: Image Gallery -->
+                <div class="detail-gallery">
+                    <div class="product-image">
+                        <img id="cup-holder-main-image" src="images/cup-holder-trashcan-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Crect fill='%23f9fafb' width='400' height='400'/%3E%3Ctext x='50%' y='50%' font-size='30' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3ECup Holder Trashcan%3C/text%3E%3C/svg%3E&quot;" alt="Cup Holder Trashcan">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevCupHolderImage()">❮ Previous</button>
+                        <span class="image-counter"><span id="cup-holder-current-image">1</span> / 2</span>
+                        <button class="gallery-btn next-btn" onclick="nextCupHolderImage()">Next ❯</button>
+                    </div>
+                </div>
+
+                <!-- Right: Product Info -->
+                <div class="detail-info">
+                    <h1>Cup Holder Trashcan</h1>
+                    <p class="detail-price">$7.99</p>
+
+                    <div class="detail-section">
+                        <h3>Features</h3>
+                        <ul class="detail-features">
+                            <li>✓ Fits Standard Cup Holders</li>
+                            <li>✓ Compact Trash Bin</li>
+                            <li>✓ Car & Desk Friendly</li>
+                            <li>✓ Easy to Empty</li>
+                            <li>✓ 100% 3D-Printed PLA</li>
+                            <li>✓ No Assembly Required</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3>Description</h3>
+                        <p>Mini trash can that fits snugly into your car's cup holder or a desk cup holder, keeping small trash contained and easy to empty on the go. A simple, practical print that keeps your space tidy.</p>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3>Specifications</h3>
+                        <ul class="detail-specs">
+                            <li><strong>Material:</strong> PLA (3D Printed)</li>
+                            <li><strong>Color:</strong> Available in multiple colors</li>
+                            <li><strong>Compatibility:</strong> Standard cup holders (car or desk)</li>
+                            <li><strong>Weight:</strong> Lightweight</li>
+                        </ul>
+                    </div>
+
+                    <!-- Order Options -->
+                    <div class="detail-section order-section">
+                        <h3>Order Now</h3>
+                        <div class="order-buttons">
+                            <a href="https://wa.me/201210340369?text=Hi%20I%20want%20to%20order%20Cup%20Holder%20Trashcan%20for%20%247.99" target="_blank" class="btn btn-primary">💬 Order on WhatsApp</a>
+                            <a href="tel:+201210340369" class="btn btn-primary">📞 +20 121 0340369</a>
+                        </div>
+                        <p class="price-note">Price: $7.99 | Quantity: <input type="number" id="quantity" value="1" min="1" max="10" style="width: 60px; padding: 5px;"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MakeItReal. Premium 3D Printed Products. All rights reserved.</p>
+            <p>Made with ❤️ for quality craftsmanship</p>
+            <div class="social-links">
+                <a href="#">WhatsApp</a>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

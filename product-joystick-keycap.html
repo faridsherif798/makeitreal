@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Joystick Keycap - Arrow Design - Premium 3D Printed Product | MakeItReal">
+    <title>Joystick Keycap - Arrow Design | MakeItReal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">🎯 MakeItReal</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="index.html#contact">Order Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <a href="index.html#products" class="back-link">← Back to Products</a>
+
+            <div class="detail-content">
+                <!-- Left: Image Gallery -->
+                <div class="detail-gallery">
+                    <div class="product-image">
+                        <img id="joystick-main-image" src="images/joystick-keycap-1.jpg" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Crect fill='%23f9fafb' width='400' height='400'/%3E%3Ctext x='50%' y='50%' font-size='30' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EJoystick Keycap%3C/text%3E%3C/svg%3E&quot;" alt="Joystick Keycap">
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn prev-btn" onclick="prevJoystickImage()">❮ Previous</button>
+                        <span class="image-counter"><span id="joystick-current-image">1</span> / 4</span>
+                        <button class="gallery-btn next-btn" onclick="nextJoystickImage()">Next ❯</button>
+                    </div>
+                </div>
+
+                <!-- Right: Product Info -->
+                <div class="detail-info">
+                    <h1>Joystick Keycap - Arrow Design</h1>
+                    <p class="detail-price">$6.99</p>
+
+                    <div class="detail-section">
+                        <h3>Features</h3>
+                        <ul class="detail-features">
+                            <li>✓ Unique Arrow Design</li>
+                            <li>✓ Keyboard Compatible</li>
+                            <li>✓ Vibrant Colors</li>
+                            <li>✓ Easy Swap</li>
+                            <li>✓ 100% 3D-Printed PLA</li>
+                            <li>✓ Snap-Fit Install</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3>Description</h3>
+                        <p>Stylish joystick keycap for mechanical keyboards. Express yourself! Swaps easily onto standard mechanical switches for a fun, tactile arrow-key upgrade.</p>
+                    </div>
+
+                    <div class="detail-section">
+                        <h3>Specifications</h3>
+                        <ul class="detail-specs">
+                            <li><strong>Material:</strong> PLA (3D Printed)</li>
+                            <li><strong>Color:</strong> Available in multiple colors</li>
+                            <li><strong>Compatibility:</strong> Standard mechanical keyboard switches</li>
+                            <li><strong>Weight:</strong> Lightweight</li>
+                        </ul>
+                    </div>
+
+                    <!-- Order Options -->
+                    <div class="detail-section order-section">
+                        <h3>Order Now</h3>
+                        <div class="order-buttons">
+                            <a href="https://wa.me/201210340369?text=Hi%20I%20want%20to%20order%20Joystick%20Keycap%20-%20Arrow%20Design%20for%20%246.99" target="_blank" class="btn btn-primary">💬 Order on WhatsApp</a>
+                            <a href="tel:+201210340369" class="btn btn-primary">📞 +20 121 0340369</a>
+                        </div>
+                        <p class="price-note">Price: $6.99 | Quantity: <input type="number" id="quantity" value="1" min="1" max="10" style="width: 60px; padding: 5px;"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MakeItReal. Premium 3D Printed Products. All rights reserved.</p>
+            <p>Made with ❤️ for quality craftsmanship</p>
+            <div class="social-links">
+                <a href="#">WhatsApp</a>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
